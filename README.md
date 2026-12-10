@@ -1,17 +1,16 @@
 # Vaibhav Lathiya, FCA, CPA – Finance Portfolio
 
-Professional portfolio of **Vaibhav Lathiya**, Chartered Accountant (ICAI) and CPA Australia with 10+ years in finance, accounting, tax and audit across the UAE, Oman and India. Leads a 5-person finance team and a 4-day month-end close on Microsoft Dynamics 365.
+Professional portfolio of **Vaibhav Lathiya**, FCA and CPA Australia, Finance Manager with 10+ years in finance and audit across the UAE, Oman and India.
 
 **Live site:** https://cavaibhavlathiya.github.io
 
 ## Focus areas
 
-- Month-end and year-end close and IFRS financial statements (incl. IFRS 15 and IFRS 16)
-- Management reporting, budgeting, forecasting and variance analysis
-- UAE VAT, UAE Corporate Tax, transfer pricing and e-invoicing
-- Intercompany, multi-currency and treasury accounting
-- Internal controls, audit coordination and team leadership
-- Reporting automation with Power BI, Excel and AI tools
+- Month-end close cut from 6 to 4 days for 3 entities, team of 5
+- IFRS 15 working for AED 100m of deferred-payment sales
+- AED 150m of bank facilities with no covenant breaches
+- Group consolidation and FY2027 budget
+- UAE VAT and Corporate Tax with zero penalties
 
 ## Repository contents
 
